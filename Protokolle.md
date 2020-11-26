@@ -1,6 +1,6 @@
 Ein Protokoll ist im Prinzip eine Sprache für die Kommunikation zwischen Computern oder Teilen von Computern.
 
-Das rudimentärste Protokoll steht in der [Grafik](#Grafik_Protokolle) ganz unten. Dabei handelt es sich um eine blanke Leitung, über die Daten in Form elektrischer Impulse übermittelt werden. Darauf aufbauend existieren etwas abstraktere Protokolle wie Ethernet und IP. Doch der für Anwendungsprogrammierer eigentlich interessante Teil fängt erst oberhalb des IP-Protokolls an, nämlich bei den Transportprotokollen TCP und UDP.
+Das rudimentärste Protokoll steht in der [Grafik](#Grafik_Protokolle) unten. Dabei handelt es sich um eine blanke Leitung, über die Daten in Form elektrischer Impulse übermittelt werden. Darauf aufbauend existieren etwas abstraktere Protokolle wie Ethernet und IP. Doch der für Anwendungsprogrammierer eigentlich interessante Teil fängt erst oberhalb des IP-Protokolls an, nämlich bei den Transportprotokollen TCP und UDP.
 
 Auf TCP und UDP bauen dann weitere Protokolle auf. _(z.B. HTTP auf TCP)_
 
