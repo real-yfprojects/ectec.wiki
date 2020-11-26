@@ -1,2 +1,3 @@
-- [Home](https://github.com/real-yfprojects/chattool/wiki)
-- 
+1. [Home](https://github.com/real-yfprojects/chattool/wiki)
+2. [Internetlehre](https://github.com/real-yfprojects/chattool/wiki/Internetlehre)
+    1. [Protokolle](https://github.com/real-yfprojects/chattool/wiki/Protokolle)
