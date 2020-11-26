@@ -57,7 +57,10 @@ Content-Type: text/html
 
 Der Server sendet eine Fehlermeldung sowie einen Fehlercode zurück, wenn die Information aus irgendeinem Grund nicht gesendet werden kann, allerdings werden auch dann Statuscodes verwendet, wenn die Anfrage erfolgreich war, in dem Falle (meistens) 200 OK. Der genaue Ablauf dieses Vorgangs (Anfrage und Antwort) ist in der HTTP-Spezifikation festgelegt. 
 
+Mehr auf [Wikipedia (Deutsch)](https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
+
 ***
 Quellen
 -------
 - Python 3 - Das umfassende Handbuch, Johannes Ernesti, Peter Kaiser, Rheinwerk Verlag, Bonn 2017, 5. Auflage
+- Wikipedia https://de.wikipedia.org/wiki/Hypertext_Transfer_Protocol abgerufen am 26.11.2020 um 20:00 Uhr
