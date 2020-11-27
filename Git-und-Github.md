@@ -9,11 +9,11 @@
 
 # The Pro Git Book
 
-[The Pro Git Book](https://git-scm.com/book/en/v2) *official* *(deutsche Version verfügbar)*
+Das offizielle [The Pro Git Book](https://git-scm.com/book/en/v2) *(deutsche Version verfügbar)* ist nicht nur voller Pro-Wissen, sondern erklärt auch Einsteigern die praktische Verwendung von Git.
 
 Hier meine präferierte Lesereihenfolge:
 
 1. [Git Basics - Getting a Git Repository](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository)
 2. [Git Basics - Working with Remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
 3. [Git Basics - Recording Changes to the Repository](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
-4. ...
+4. *der Rest in Reihenfolge*
