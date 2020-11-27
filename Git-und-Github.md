@@ -2,4 +2,5 @@
 
 [Git Official Website](https://git-scm.com/)
 
-[The Pro Git Book](https://git-scm.com/book/en/v2) on the official Git website
+[The Pro Git Book](https://git-scm.com/book/en/v2) <br>
+on the official Git website
