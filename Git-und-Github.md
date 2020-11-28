@@ -9,7 +9,7 @@
 
 # The Pro Git Book
 
-Das offizielle [The Pro Git Book](https://git-scm.com/book/en/v2) *(deutsche Version verfügbar)* ist nicht nur voller Pro-Wissen, sondern erklärt auch Einsteigern die praktische Verwendung von Git.
+Das offizielle [The Pro Git Book](https://git-scm.com/book/en/v2) *(deutsche Version verfügbar)* ist nicht nur voller Pro-Wissen, sondern erklärt auch Einsteigern die praktische Verwendung von Git. Es existiert auch ein [Kapitel](https://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration) ausschließlich zu Github.
 
 Hier meine präferierte Lesereihenfolge:
 
