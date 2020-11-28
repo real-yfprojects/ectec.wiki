@@ -22,5 +22,6 @@ Hier meine präferierte Lesereihenfolge:
 7. [Git Branching - Branch Management](https://git-scm.com/book/en/v2/Git-Branching-Branch-Management)
 8. [Git Branching - Branching Workflows](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows)
 9. [Git Branching - Remote Branches](https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
+10. [Git Branching - Rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 99. [Git Tools - Credential Storage](https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage) for http
 4. *der Rest in Reihenfolge*
