@@ -21,4 +21,5 @@ Hier meine präferierte Lesereihenfolge:
 6. [Git Branching - Basic Branching and Merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 7. [Git Branching - Branch Management](https://git-scm.com/book/en/v2/Git-Branching-Branch-Management)
 8. [Git Branching - Branching Workflows](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows)
+9. [Git Branching - Remote Branches](https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
 4. *der Rest in Reihenfolge*
