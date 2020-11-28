@@ -31,3 +31,7 @@ Hier meine präferierte Lesereihenfolge:
 ### Fortgeschritten
 [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
     - Externe Repostories einbinden
+
+[Advanced Merging](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
+
+[Git Configuration](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
