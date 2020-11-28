@@ -28,7 +28,8 @@ Hier meine präferierte Lesereihenfolge:
 99. [Git Tools - Credential Storage](https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage)  - Authentifizierung bei HTTPS
 4. *der Rest in Reihenfolge*
 
-### Fortgeschritten
+### Fortgeschrittene Themen
+
 [Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
     - Externe Repostories einbinden
 
