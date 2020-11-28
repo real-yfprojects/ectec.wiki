@@ -18,4 +18,6 @@ Hier meine präferierte Lesereihenfolge:
 2. [Git Basics - Working with Remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
 3. [Git Basics - Recording Changes to the Repository](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
 5. [Git Branching - Branches in a Nutshell](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
+6. [Git Branching - Basic Branching and Merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+7. [Git Branching - Branch Management](https://git-scm.com/book/en/v2/Git-Branching-Branch-Management)
 4. *der Rest in Reihenfolge*
