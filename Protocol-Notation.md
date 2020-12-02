@@ -102,6 +102,6 @@ end
 <br>
 [2-3] Some variables are defined. They only exist inside this process.
 <br>
-[4] This is a simple *action* block. It starts with `begin` and ends with `end`. In between, actions of the process are defined. They are executed like a loop. Starting with the first action, each actions *guard* is checked, depending on its state the *statement* is executed. This is repeated until the statement `exit` is triggered. This statement is only available in this block.
+[4] This is a simple *action* block. It starts with `begin` and ends with `end`. In between, actions of the process are defined. They are executed like a loop. Starting with the first action, each actions *guard* is checked, depending on its state the *statement* is executed. This is repeated until the statement `exit` is executed. This statement is only available in this block.
 [5] `any` is a keyword representing any value the process might want to set there. The value therefore isn't related to the protocol.
 [9] Text in curly brackets (`{` `}`) is interpreted as a comment and does not affect the protocol.
