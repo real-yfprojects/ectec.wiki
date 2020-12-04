@@ -1,3 +1,19 @@
+# Introduction
+
+This Protocol Notation is designed to notate protocols based on TCP.
+It therefore supports the following actions of the TCP protocol.
+
+*TCP action* | *statement*
+---------- | ---------
+bind       | ???
+connect    | ???
+recv       | ???
+send       | ???
+sendall    | ???
+
+
+
+
 # Processes And Channels
 
 A protocol is defined by a number, mostly 2, processes that use channels between them to communicate.
