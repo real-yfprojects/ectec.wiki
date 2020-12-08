@@ -1,1 +1,0 @@
-[Protokolle](https://github.com/real-yfprojects/chattool/wiki/Protokolle)
