@@ -1,0 +1,1 @@
+[Internationalisation of PyQt5 Applications](https://doc.bccnsoft.com/docs/PyQt5/i18n.html)
