@@ -1,1 +1,1 @@
-[Protokolle](https://github.com/real-yfprojects/chattool/wiki/network//Protokolle)
+[Protokolle](https://github.com/real-yfprojects/chattool/wiki/network%2FProtokolle)
