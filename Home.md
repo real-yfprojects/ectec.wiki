@@ -11,4 +11,4 @@ Then have a look at the following sides!
 
 1. Information about [Git and Github](../wiki/Git-und-Github)
 2. Information about [the Internet, the Web and Networking](../wiki/Internetlehre)
-   1. [Protocols](../wiki/Protokolle)
+   1. [Protocols](../wiki/Network::Protokolle)
