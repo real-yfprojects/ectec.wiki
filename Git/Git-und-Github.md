@@ -26,8 +26,10 @@ Hier meine präferierte Lesereihenfolge:
 8. [Git Branching - Branching Workflows](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows)
 9. [Git Branching - Remote Branches](https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
 10. [Git Branching - Rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
-99. [Git Tools - Credential Storage](https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage)  - Authentifizierung bei HTTPS
-4. *der Rest in Reihenfolge*
+50. [Git Tools - Interactive Staging](https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging)
+51. [Git Tools - Credential Storage](https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage)  - Authentifizierung bei HTTPS
+52. [Git Tools - Rewriting History](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)
+4. *der Rest in gegebener Reihenfolge*
 
 ### Fortgeschrittene Themen
 
