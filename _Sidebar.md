@@ -4,3 +4,6 @@
 3. [Netzwerklehre](../wiki/Netzwerklehre)
     1. [Protokolle](../wiki/Network::Protokolle)
     <!-- 2. [Own Protocol Notation](../wiki/Network::Protocol-Notation) -->
+
+4. [Python](../wiki/Python)
+   1. [Distribution](../wiki/Python::Distribution)
