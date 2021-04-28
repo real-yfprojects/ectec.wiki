@@ -1,1 +1,1 @@
-**The ectec Wiki**  - _A educational chat tool for learning how encrypted communication works_
+**The ectec Wiki**  - _An educational chat tool for learning how encrypted communication works_
